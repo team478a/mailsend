@@ -1,0 +1,1 @@
+-- Intentionally empty. Create Auth users through Supabase Dashboard or the local Studio.
