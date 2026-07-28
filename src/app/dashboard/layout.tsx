@@ -16,10 +16,11 @@ export default async function DashboardLayout({ children }: Readonly<{ children:
         <nav aria-label="管理メニュー" className="hidden items-center gap-1 md:flex">
           <Link href="/dashboard" className="rounded-lg px-3 py-2 text-sm font-semibold text-slate-600 hover:bg-slate-50">概要</Link>
           <Link href="/dashboard/customers" className="rounded-lg px-3 py-2 text-sm font-semibold text-slate-600 hover:bg-slate-50">顧客管理</Link>
+          <Link href="/dashboard/campaigns" className="rounded-lg px-3 py-2 text-sm font-semibold text-slate-600 hover:bg-slate-50">キャンペーン</Link>
         </nav>
         <div className="flex items-center gap-3"><span className="hidden max-w-52 truncate text-sm text-slate-500 sm:block">{user.email}</span><form action={logout}><button className="rounded-lg border border-slate-200 px-3 py-2 text-xs font-bold text-slate-600 hover:bg-slate-50">ログアウト</button></form></div>
       </div>
-      <nav aria-label="モバイル管理メニュー" className="flex border-t border-slate-100 px-5 md:hidden"><Link href="/dashboard" className="px-3 py-3 text-sm font-semibold text-slate-600">概要</Link><Link href="/dashboard/customers" className="px-3 py-3 text-sm font-semibold text-slate-600">顧客管理</Link></nav>
+      <nav aria-label="モバイル管理メニュー" className="flex border-t border-slate-100 px-5 md:hidden"><Link href="/dashboard" className="px-3 py-3 text-sm font-semibold text-slate-600">概要</Link><Link href="/dashboard/customers" className="px-3 py-3 text-sm font-semibold text-slate-600">顧客管理</Link><Link href="/dashboard/campaigns" className="px-3 py-3 text-sm font-semibold text-slate-600">キャンペーン</Link></nav>
     </header>
     {children}
   </div>;

@@ -181,7 +181,12 @@ export type Database = {
       };
     };
     Views: Record<string, never>;
-    Functions: Record<string, never>;
+    Functions: {
+      set_campaign_audience: {
+        Args: { p_campaign_id: string; p_customer_ids: string[] };
+        Returns: number;
+      };
+    };
     Enums: {
       campaign_status: "draft" | "ready" | "sending" | "completed" | "cancelled";
       delivery_attempt_status: "started" | "succeeded" | "failed";
