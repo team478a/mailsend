@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+:root { --background: #f6f7f9; --foreground: #172033; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--background); color: var(--foreground); font-family: "Hiragino Sans", "Yu Gothic", system-ui, sans-serif; }
+button, input { font: inherit; }
+button:focus-visible, input:focus-visible, a:focus-visible { outline: 3px solid rgba(59, 130, 246, 0.35); outline-offset: 2px; }
+
+@layer components {
+  .control { @apply block w-full rounded-xl border border-slate-200 bg-white px-4 py-3 font-normal outline-none transition focus:border-blue-500; }
+}
